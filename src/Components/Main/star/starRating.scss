@@ -1,0 +1,13 @@
+.stars {
+    display: flex;
+    gap: 5px;
+}
+
+.stars svg {
+    width: 22px;
+    fill: #ccc;
+}
+
+.stars svg.active {
+    fill: #ff9e0b;
+}

@@ -1,0 +1,47 @@
+.nav {
+    &__box {
+        max-width: 1440px;
+        height: 117px;
+        opacity: 1;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &__basket-icon {
+        font-size: 30px;
+        cursor: pointer;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav {
+        &__box {
+            height: 92px;
+        }
+        &__logo {
+            img{
+                height: 60px;
+            }
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .nav {
+        &__box {
+            height: 78px;
+        }
+
+        &__logo {
+            img {
+                max-width: 110px;
+            }
+        }
+
+        &__basket-icon {
+            font-size: 26px;
+        }
+    }
+}

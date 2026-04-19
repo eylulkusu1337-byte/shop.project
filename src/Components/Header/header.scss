@@ -1,0 +1,131 @@
+.header {
+    width: 100%;
+    padding: 15px 20px;
+    background: #111;
+    color: #fff;
+
+    &__box {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    &__logo {
+        font-size: 22px;
+        font-weight: 600;
+    }
+
+    &__select {
+        display: flex;
+        column-gap: 15px;
+        select {
+            padding: 8px 12px;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+            background: #222;
+            color: #fff;
+            cursor: pointer;
+            font-size: 14px;
+
+            &:hover {
+                background: #333;
+            }
+        }
+    }
+        .search {
+            width: 300px;
+    
+            &__box {
+                position: relative;
+            }
+    
+            &__icon {
+                position: absolute;
+                left: 10px;
+                top: 50%;
+                transform: translateY(-50%);
+                color: #888;
+            }
+    
+            input {
+                width: 100%;
+                padding: 10px 10px 10px 35px;
+                border: 1px solid #ccc;
+                border-radius: 8px;
+                outline: none;
+            }
+    
+            button {
+                position: absolute;
+                right: 5px;
+                bottom: 5px;
+                padding: 5px 10px;
+                background: black;
+                color: #fff;
+                border-radius: 6px;
+                cursor: pointer;
+            }
+        }
+}
+
+@media (max-width: 992px) {
+    .header {
+        &__box {
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        &__select {
+            width: 100%;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            row-gap: 12px;
+        }
+
+        .search {
+            width: 100%;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        padding: 15px 0;
+
+        &__box {
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        &__logo {
+            font-size: 20px;
+            text-align: center;
+        }
+
+        &__select {
+            flex-direction: column;
+        }
+
+        &__select select,
+        .search {
+            width: 100%;
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        .search {
+            input {
+                padding-right: 85px;
+            }
+
+            button {
+                padding: 5px 8px;
+            }
+        }
+    }
+}
